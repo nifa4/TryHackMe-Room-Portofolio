@@ -21,13 +21,13 @@ Dokumentasi ini mencakup proses investigasi, metode yang digunakan, tools penduk
 
 ### Question 1: What is the commercial name of this circuit?
 
-#### Observation & Analysis
+#### Obeservasi dan Analisis
 
 Saat pertama kali membuka foto yang diberikan, saya langsung mengenali beberapa elemen visual, terutama logo dan tulisan Pertamina yang terlihat di sekitar area sirkuit. Selain itu, terlihat lintasan balap motor beserta beberapa motor yang sedang berada di lintasan.
 
 Berdasarkan petunjuk tersebut, saya langsung menduga bahwa foto tersebut diambil di Sirkuit MotoGP Mandalika, Indonesia.
 
-#### Verification Using Google Lens
+#### Verivikasi menggunakan Google lens
 
 Untuk memastikan dugaan awal tersebut, saya menggunakan fitur *reverse image search* melalui Google Lens.
 
