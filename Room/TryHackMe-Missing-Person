@@ -1,6 +1,11 @@
+
 # TryHackMe - Missing Person
 
-## Pendahuluan
+![Platform](https://img.shields.io/badge/Platform-TryHackMe-red?logo=tryhackme)
+![Category](https://img.shields.io/badge/Category-OSINT-blue)
+![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
+
+## Introduction
 
 Repository ini berisi dokumentasi proses investigasi dan pembelajaran saya dalam menyelesaikan room **Missing Person** di TryHackMe.
 
@@ -16,13 +21,13 @@ Dokumentasi ini mencakup proses investigasi, metode yang digunakan, tools penduk
 
 ### Question 1: What is the commercial name of this circuit?
 
-**Observasi dan Analisis**
+#### Observation & Analysis
 
 Saat pertama kali membuka foto yang diberikan, saya langsung mengenali beberapa elemen visual, terutama logo dan tulisan Pertamina yang terlihat di sekitar area sirkuit. Selain itu, terlihat lintasan balap motor beserta beberapa motor yang sedang berada di lintasan.
 
 Berdasarkan petunjuk tersebut, saya langsung menduga bahwa foto tersebut diambil di Sirkuit MotoGP Mandalika, Indonesia.
 
-**Verifikasi Menggunakan Google Lens**
+#### Verification Using Google Lens
 
 Untuk memastikan dugaan awal tersebut, saya menggunakan fitur *reverse image search* melalui Google Lens.
 
@@ -30,9 +35,36 @@ Hasil pencarian menampilkan kecocokan visual dengan gambar-gambar yang berkaitan
 
 Dengan demikian, dugaan bahwa foto tersebut berasal dari Sirkuit Mandalika mendapatkan konfirmasi melalui pencarian gambar terbalik menggunakan Google Lens.
 
-**Kesimpulan**
+#### Conclusion
 
-Identifikasi lokasi mengarah pada Sirkuit Mandalika. Selanjutnya, saya perlu memastikan nama komersial lengkapnya sesuai dengan pertanyaan challenge.
+Identifikasi lokasi mengarah pada Sirkuit Mandalika. Selanjutnya, saya perlu memastikan nama komersial lengkap sirkuit sesuai dengan pertanyaan challenge.
 
 ---
 
+## Tools Used
+
+- Google Lens - Reverse Image Search
+- Google Search - Information Verification
+
+---
+
+## Key Takeaways
+
+- Recognizing visual clues from photographs.
+- Using reverse image search for OSINT investigations.
+- Identifying locations through visual evidence.
+- Verifying initial assumptions using external sources.
+
+---
+
+## Disclaimer
+
+This repository is created for educational purposes as part of my cybersecurity learning journey.
+
+All investigation activities are conducted within the scope of the TryHackMe training environment. Sensitive personal information is excluded from public documentation.
+
+---
+
+**Room:** [TryHackMe - Missing Person](https://tryhackme.com/room/missingperson)
+
+*Learn. Investigate. Document. Improve.*
