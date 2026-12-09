@@ -73,6 +73,34 @@ Berdasarkan informasi yang ditemukan, rangkaian event MotoGP Mandalika 2025 berl
 
 ---
 
+### Question 3: He told me he ate delicious Mexican food. What is the name of the restaurant?
+
+#### Investigation Process
+
+Pada tahap ini, saya menggunakan **Google Lens** untuk melakukan reverse image search terhadap foto yang diberikan.
+
+Saya mengunggah gambar tersebut ke Google Lens untuk mencari kecocokan visual dengan gambar lain yang tersedia di internet.
+
+Dari hasil pencarian, saya menemukan kecocokan yang mengarah pada sebuah restoran Meksiko bernama **Cantina Mexicana**.
+
+Berdasarkan hasil tersebut, saya mengidentifikasi restoran tersebut sebagai tempat yang dimaksud dalam pertanyaan.
+
+#### Evidence
+
+![Google Lens Results - Cantina Mexicana](https://raw.githubusercontent.com/nifa4/TryHackMe-Room-Portofolio/main/Cuplikan%20layar%202026-12-09%20204333.png)
+
+*Figure 3. Google Lens reverse image search results identifying Cantina Mexicana.*
+
+#### Conclusion
+
+Hasil reverse image search menggunakan Google Lens mengarah pada restoran Cantina Mexicana.
+
+#### Final Answer
+
+> **Cantina Mexicana**
+
+---
+
 ## Tools Used
 
 - Google Lens - Reverse Image Search
