@@ -35,9 +35,41 @@ Hasil pencarian menampilkan kecocokan visual dengan gambar-gambar yang berkaitan
 
 Dengan demikian, dugaan bahwa foto tersebut berasal dari Sirkuit Mandalika mendapatkan konfirmasi melalui pencarian gambar terbalik menggunakan Google Lens.
 
+![Google Lens Search Results](https://github.com/nifa4/TryHackMe-Room-Portofolio/blob/main/Cuplikan%20layar%202026-12-09%20191339.png?raw=true)
+
+#### Answer
+
+> **Pertamina Mandalika International Street Circuit**
+
 #### Conclusion
 
 Identifikasi lokasi mengarah pada Sirkuit Mandalika. Selanjutnya, saya perlu memastikan nama komersial lengkap sirkuit sesuai dengan pertanyaan challenge.
+
+---
+
+### Question 2: When did the event take place?
+
+#### Investigation Process
+
+Setelah berhasil mengidentifikasi lokasi sirkuit, saya melanjutkan investigasi untuk mengetahui tanggal penyelenggaraan event MotoGP tersebut.
+
+Saya melakukan pencarian melalui Google Search menggunakan kata kunci:
+
+`kapan motogp 2025 mandalika dilaksanakan?`
+
+Berdasarkan hasil pencarian, saya menemukan informasi bahwa rangkaian **MotoGP Mandalika 2025 (Pertamina Grand Prix of Indonesia 2025)** berlangsung pada tanggal **3–5 Oktober 2025**.
+
+Hasil pencarian juga menunjukkan bahwa balapan utama diselenggarakan pada Minggu, 5 Oktober 2025.
+
+![Google Search Results - MotoGP Mandalika 2025](https://raw.githubusercontent.com/nifa4/TryHackMe-Room-Portofolio/main/Cuplikan%20layar%202026-12-09%20202858.png)
+
+#### Conclusion
+
+Berdasarkan informasi yang ditemukan, rangkaian event MotoGP Mandalika 2025 berlangsung pada **3–5 Oktober 2025**.
+
+#### Final Answer
+
+> **03-05/10/2025**
 
 ---
 
